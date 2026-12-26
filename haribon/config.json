@@ -1,0 +1,14 @@
+{
+    "deck": "",
+    "learner": "a language learner",
+    "data_dir": "",
+    "profile_file": "",
+    "popup_when_done": true,
+    "claude_path": "",
+    "coach": "",
+    "ollama_model": "",
+    "ollama_url": "http://127.0.0.1:11434",
+    "last_popup": "",
+    "ask_block_minutes": 5,
+    "ask_confirm_minutes": 60
+}

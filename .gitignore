@@ -1,0 +1,6 @@
+__pycache__/
+haribon/meta.json
+haribon/user_files/
+dist/
+.DS_Store
+.leakcheck-private
