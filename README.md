@@ -122,7 +122,8 @@ Questions, bugs or ideas: xmatthewochoa@gmail.com, or open an issue on this repo
 
 ## Support and refunds
 
-Haribon is free. If you'd like to support it, you can sponsor it on
+Haribon is free. If you'd like to support it, you can
+[buy me a coffee](https://buymeacoffee.com/xmatthewocd) or sponsor it on
 [GitHub Sponsors](https://github.com/sponsors/u-Shiyuh), once or monthly. Support is voluntary and
 isn't required for any feature. Support payments are non-refundable, except for mistakes (for example, a duplicate payment):
 email the address above and it will be refunded.
